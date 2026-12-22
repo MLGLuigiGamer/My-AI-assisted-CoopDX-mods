@@ -16,7 +16,7 @@ Hat Kid and Bow Kid bring their umbrellas to the Mushroom Kingdom.
 - **What’s inside:** Dual-character setup (Hat Kid & Bow Kid) with umbrella combat, homing midair attacks, and dive-jump movement.
 
 
-### [CS] Minion (not ready yet)
+### [CS] Minions (not ready yet)
 
 Three enemies, three ways to get around, and one good reason to keep an eye on anyone jumping overhead.
 
