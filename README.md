@@ -35,8 +35,7 @@ In Drench Game’s Star Steal, carrying the star caps Chuck’s charge speed at 
 
 ## Gameplay and utilities
 
-| Mod | What it does | Download |
-| --- | --- | --- |
+| Mod | 
 | **Luigi Water Run** | Hit the water at full speed as Luigi and run on the water like you're playing sm64ds.|
 
-| **Coinbag** | Tracks lifetime coins from pickups, Drench Game winnings, and successful CoopWare minigames. Use `/coinbag` to toggle the display and `/coinstats` to see the breakdown.|
+| **Coinbag** | Tracks lifetime coins from pickups, Drench Game winnings, and successful CoopWare minigames. Use `/coinbag` to toggle the display and `/coinstats` to see the breakdown.
