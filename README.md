@@ -1,6 +1,10 @@
 # AI-Assisted Mod Archive
 
-Repository of `.rar` mod releases created with the help of Ai
+Repository of `.rar` mod releases created with the help of AI.
+
+This repository mainly exists because I wanted for people to be able to access these and use or modify them if they wanted without having to ask me.
+
+I made these for fun and to see what was possible, that and because I kinda just wanted to create something I thought people might enjoy.
 
 ## Character Select
 
