@@ -2,7 +2,7 @@
 
 Repository of `.rar` mod releases created with the help of AI.
 
-This repository mainly exists because I wanted for people to be able to access these whenever they wanted
+This repository mainly exists because I wanted people to be able to access these whenever they wanted, if they wanted
 
 I made these for fun and to see what was possible, that and because I kinda just wanted to create something I thought people might enjoy.
 
